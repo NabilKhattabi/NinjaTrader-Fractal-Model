@@ -92,13 +92,11 @@ Default deviation levels: `-1, -2, -3`.
 
 ## Installation
 
-1. Download `FractalModel.cs`.
+1. Download the ZIP file.
 2. Open NinjaTrader 8.
-3. Go to **New → NinjaScript Editor**.
-4. Locate the **Indicators** folder.
-5. Add the source code to your NinjaScript project.
-6. Compile the script.
-7. Add **Fractal** to your chart.
+3. Go to **Tools → Import → NinjaScript Add-On**.
+4. Select the ZIP file and complete the import.
+5. Add **Fractal** from the chart's Indicators menu.
 
 ## Usage Guide
 
