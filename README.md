@@ -1,131 +1,23 @@
-# Fractal – HTF C2/C3/C4 Model with CISD
+<html>
+<body>
+<!--StartFragment--><h1><span>Fractal – HTF C2/C3/C4 Model with CISD</span></h1><h2><span>Overview</span></h2><p><strong><span>Fractal</span></strong><span> is a NinjaTrader 8 indicator designed to identify and visualize HTF C2/C3/C4 price-action models, liquidity sweeps, and CISD confirmations.</span></p><p><span>It builds higher-timeframe candle structures from the active chart data and tracks bullish and bearish setups through their different phases. The indicator also provides HTF candle previews, equilibrium levels, T-Spot zones, deviation projections, and a customizable dashboard.</span></p><h2><span>
 
-## Overview
+<img width="1353" height="683" alt="Fractal" src="https://github.com/user-attachments/assets/fba7ab5e-f652-4acd-86ea-74cddaf2a47d" />
 
-**Fractal** is a NinjaTrader 8 indicator designed to identify and visualize HTF C2/C3/C4 price-action models, liquidity sweeps, and CISD confirmations.
 
-It builds higher-timeframe candle structures from the active chart data and tracks bullish and bearish setups through their different phases. The indicator also provides HTF candle previews, equilibrium levels, T-Spot zones, deviation projections, and a customizable dashboard.
+Key Features</span>
 
-## Key Features
+</h2><h3><span>1. Fractal C2/C3/C4 Model</span></h3><ul><li><p><span>Identifies bullish and bearish C2 setups.</span></p></li><li><p><span>Tracks the development of C2, C3, and C4 phases.</span></p></li><li><p><span>Monitors relevant HTF highs and lows and liquidity sweeps.</span></p></li><li><p><span>Tracks setup invalidation and structural changes.</span></p></li><li><p><span>Supports bullish, bearish, and neutral bias filtering.</span></p></li></ul><h3><span>2. CISD Confirmation</span></h3><ul><li><p><span>Identifies potential bullish and bearish CISD levels.</span></p></li><li><p><span>Displays early CISD indications when enabled.</span></p></li><li><p><span>Confirms bullish CISD when price closes above the relevant level.</span></p></li><li><p><span>Confirms bearish CISD when price closes below the relevant level.</span></p></li><li><p><span>Includes optional early CISD alerts.</span></p></li></ul><h3><span>3. Multi-Timeframe Fractal Alignment</span></h3><p><span>The indicator supports automatic, predefined, and custom timeframe configurations.</span></p><p><strong><span>Automatic mapping:</span></strong></p>
+Chart Timeframe | HTF
+-- | --
+1 Minute | 15 Minutes
+3 Minutes | 30 Minutes
+5 Minutes | 1 Hour
+15 Minutes | 4 Hours
+1 Hour | 1 Day
+4 Hours | 1 Week
+1 Day | 1 Month
 
-### 1. Fractal C2/C3/C4 Model
-- Identifies bullish and bearish C2 setups.
-- Tracks the development of C2, C3, and C4 phases.
-- Monitors relevant HTF highs and lows and liquidity sweeps.
-- Tracks setup invalidation and structural changes.
-- Supports bullish, bearish, and neutral bias filtering.
-
-### 2. CISD Confirmation
-- Identifies potential bullish and bearish CISD levels.
-- Displays early CISD indications when enabled.
-- Confirms bullish CISD when price closes above the relevant level.
-- Confirms bearish CISD when price closes below the relevant level.
-- Includes optional early CISD alerts.
-
-### 3. Multi-Timeframe Fractal Alignment
-
-The indicator supports automatic, predefined, and custom timeframe configurations.
-
-**Automatic mapping:**
-
-| Chart Timeframe | HTF |
-|---|---|
-| 1 Minute | 15 Minutes |
-| 3 Minutes | 30 Minutes |
-| 5 Minutes | 1 Hour |
-| 15 Minutes | 4 Hours |
-| 1 Hour | 1 Day |
-| 4 Hours | 1 Week |
-| 1 Day | 1 Month |
-
-**Predefined models:**
-- 1m → 15m
-- 3m → 30m
-- 5m → 1H
-- 15m → 4H
-- 1H → 1D
-- 4H → 1W
-- 1D → 1W
-
-Custom LTF and HTF periods are also supported.
-
-### 4. HTF Candle Visualization
-- Displays historical HTF candles on the right side of the chart.
-- Customizable bullish and bearish candle colors.
-- Optional HTF open line.
-- Optional vertical lines marking HTF period changes.
-- Configurable candle count and horizontal offset.
-- Optional HTF high and low levels.
-
-### 5. Liquidity & Price Action References
-- Optional Candle 1 Sweep visualization.
-- HTF high and low tracking.
-- Visual references for relevant liquidity levels.
-- Configurable line colors, styles, and widths.
-
-### 6. T-Spot & Equilibrium
-- Bullish and bearish T-Spot zones.
-- Customizable zone colors and opacity.
-- HTF equilibrium levels.
-- Configurable equilibrium line appearance.
-
-### 7. Deviation Projections
-- Optional deviation level projections.
-- Custom comma-separated deviation values.
-- Supports Wick and Body calculation methods.
-- Customizable line color, style, and width.
-- Optional labels for projected levels.
-
-Default deviation levels: `-1, -2, -3`.
-
-### 8. Dashboard & Customization
-- Displays instrument, timeframe alignment, directional bias, and date.
-- Customizable dashboard position and colors.
-- Configurable historical setup display.
-- Adjustable labels and visual elements.
-- Separate bullish and bearish CISD display options.
-
-### 9. Alerts
-- Optional bullish and bearish C2 alerts.
-- Optional early CISD alerts.
-- Alerts are generated in real-time.
-
-## Installation
-
-1. Download the ZIP file.
-2. Open NinjaTrader 8.
-3. Go to **Tools → Import → NinjaScript Add-On**.
-4. Select the ZIP file and complete the import.
-5. Add **Fractal** from the chart's Indicators menu.
-
-## Usage Guide
-
-1. Add the indicator to a supported chart timeframe.
-2. Select **Auto** to use automatic timeframe mapping, or choose a predefined model.
-3. Use **Custom** to configure your own LTF and HTF periods.
-4. Select the desired directional bias: Neutral, Bullish, or Bearish.
-5. Enable or disable the visual components according to your preference.
-6. Adjust HTF candle previews, T-Spot zones, equilibrium, and deviation settings.
-7. Enable alerts if you want notifications for C2 formations or early CISD confirmations.
-
-**Important:** The selected chart timeframe must be compatible with the chosen model. Auto mode supports the listed chart timeframes.
-
-## Platform & Requirements
-
-- Platform: NinjaTrader 8
-- Indicator type: Overlay
-- Calculation mode: On bar close
-
-**Technical Note:** The code uses `Calculate.OnBarClose`, so setup detection and confirmation logic operate on completed bars, not intrabar tick-by-tick signals. This distinction is important when interpreting the timing of plotted setups and confirmations.
-
-## Author
-
-**Nabil Khattabi**
-
-## Disclaimer
-
-This indicator is intended for technical analysis and educational purposes only. It does not provide financial advice or guarantee trading results. Always test and evaluate the indicator before using it in live trading.
-
-## Copyright
-
-© Nabil Khattabi. All rights reserved.
+<p><strong><span>Predefined models:</span></strong></p><ul><li><p><span>1m → 15m</span></p></li><li><p><span>3m → 30m</span></p></li><li><p><span>5m → 1H</span></p></li><li><p><span>15m → 4H</span></p></li><li><p><span>1H → 1D</span></p></li><li><p><span>4H → 1W</span></p></li><li><p><span>1D → 1W</span></p></li></ul><p><span>Custom LTF and HTF periods are also supported.</span></p><h3><span>4. HTF Candle Visualization</span></h3><ul><li><p><span>Displays historical HTF candles on the right side of the chart.</span></p></li><li><p><span>Customizable bullish and bearish candle colors.</span></p></li><li><p><span>Optional HTF open line.</span></p></li><li><p><span>Optional vertical lines marking HTF period changes.</span></p></li><li><p><span>Configurable candle count and horizontal offset.</span></p></li><li><p><span>Optional HTF high and low levels.</span></p></li></ul><h3><span>5. Liquidity &amp; Price Action References</span></h3><ul><li><p><span>Optional Candle 1 Sweep visualization.</span></p></li><li><p><span>HTF high and low tracking.</span></p></li><li><p><span>Visual references for relevant liquidity levels.</span></p></li><li><p><span>Configurable line colors, styles, and widths.</span></p></li></ul><h3><span>6. T-Spot &amp; Equilibrium</span></h3><ul><li><p><span>Bullish and bearish T-Spot zones.</span></p></li><li><p><span>Customizable zone colors and opacity.</span></p></li><li><p><span>HTF equilibrium levels.</span></p></li><li><p><span>Configurable equilibrium line appearance.</span></p></li></ul><h3><span>7. Deviation Projections</span></h3><ul><li><p><span>Optional deviation level projections.</span></p></li><li><p><span>Custom comma-separated deviation values.</span></p></li><li><p><span>Supports Wick and Body calculation methods.</span></p></li><li><p><span>Customizable line color, style, and width.</span></p></li><li><p><span>Optional labels for projected levels.</span></p></li></ul><p><span>Default deviation levels: </span><code><span>-1, -2, -3</span></code><span>.</span></p><h3><span>8. Dashboard &amp; Customization</span></h3><ul><li><p><span>Displays instrument, timeframe alignment, directional bias, and date.</span></p></li><li><p><span>Customizable dashboard position and colors.</span></p></li><li><p><span>Configurable historical setup display.</span></p></li><li><p><span>Adjustable labels and visual elements.</span></p></li><li><p><span>Separate bullish and bearish CISD display options.</span></p></li></ul><h3><span>9. Alerts</span></h3><ul><li><p><span>Optional bullish and bearish C2 alerts.</span></p></li><li><p><span>Optional early CISD alerts.</span></p></li><li><p><span>Alerts are generated in real-time.</span></p></li></ul><h2><span>Installation</span></h2><ol start="1"><li><p><span>Download </span><code><span>FractalModel.cs</span></code><span>.</span></p></li><li><p><span>Open NinjaTrader 8.</span></p></li><li><p><span>Go to </span><strong><span>New → NinjaScript Editor</span></strong><span>.</span></p></li><li><p><span>Locate the </span><strong><span>Indicators</span></strong><span> folder.</span></p></li><li><p><span>Add the source code to your NinjaScript project.</span></p></li><li><p><span>Compile the script.</span></p></li><li><p><span>Add </span><strong><span>Fractal</span></strong><span> to your chart.</span></p></li></ol><h2><span>Usage Guide</span></h2><ol start="1"><li><p><span>Add the indicator to a supported chart timeframe.</span></p></li><li><p><span>Select </span><strong><span>Auto</span></strong><span> to use automatic timeframe mapping, or choose a predefined model.</span></p></li><li><p><span>Use </span><strong><span>Custom</span></strong><span> to configure your own LTF and HTF periods.</span></p></li><li><p><span>Select the desired directional bias: Neutral, Bullish, or Bearish.</span></p></li><li><p><span>Enable or disable the visual components according to your preference.</span></p></li><li><p><span>Adjust HTF candle previews, T-Spot zones, equilibrium, and deviation settings.</span></p></li><li><p><span>Enable alerts if you want notifications for C2 formations or early CISD confirmations.</span></p></li></ol><p><strong><span>Important:</span></strong><span> The selected chart timeframe must be compatible with the chosen model. Auto mode supports the listed chart timeframes.</span></p><h2><span>Platform &amp; Requirements</span></h2><ul><li><p><span>Platform: NinjaTrader 8</span></p></li><li><p><span>Indicator type: Overlay</span></p></li><li><p><span>Calculation mode: On bar close</span></p></li></ul><p><strong><span>Technical Note:</span></strong><span> The code uses </span><code><span>Calculate.OnBarClose</span></code><span>, so setup detection and confirmation logic operate on completed bars, not intrabar tick-by-tick signals. This distinction is important when interpreting the timing of plotted setups and confirmations.</span></p><h2><span>Author</span></h2><p><strong><span>Nabil Khattabi</span></strong></p><h2><span>Disclaimer</span></h2><p><span>This indicator is intended for technical analysis and educational purposes only. It does not provide financial advice or guarantee trading results. Always test and evaluate the indicator before using it in live trading.</span></p><h2><span>Copyright</span></h2><p><span>© Nabil Khattabi. All rights reserved.</span></p><!--EndFragment-->
+</body>
+</html>
